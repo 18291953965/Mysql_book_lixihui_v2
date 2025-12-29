@@ -1,0 +1,23 @@
+1.练习上课讲的数据表相关语句，P61-63
+2.理解数据完整性的6个约束，练习 增加外键约束的语句
+3.自学安装navicat，尝试链接数据库并进行操作，下节课讲
+4.头歌练习。 
+
+
+
+
+goods和 category表创建语句如下：
+
+CREATE TABLE goods
+(gid int PRIMARY KEY, 
+ gname varchar(30) NOT NULL,
+ gprice decimal(20,2)
+ );
+
+
+CREATE TABLE cart 
+(gid int,
+ uid int,
+ cnum int,
+ PRIMARY KEY(gid,uid)
+ );

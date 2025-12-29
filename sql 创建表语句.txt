@@ -1,0 +1,7 @@
+
+
+create table users(uid int not null comment '用户id',
+uname varchar(30) not null,
+ugender char(1) default  '男',
+primary key(uid)
+);
